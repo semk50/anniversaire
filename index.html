@@ -3,13 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#0e0b16">
+    <meta name="theme-color" content="#101522">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="icon-192.png">
-    <link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>ALERT-ACTIVITY</title>
 </head>
@@ -23,14 +21,27 @@
     </div>
     <div class="affiche-programme">
         <div class="affiche-tout" id="affiche-journal">
-            <h1 class="section-titre">Journal</h1>
+            <div class="section-heading">
+                <div>
+                    <p class="section-eyebrow">VOTRE ESPACE</p>
+                    <h1 class="section-titre">Journal</h1>
+                </div>
+                <p class="section-description">Gardez une trace de vos journées.</p>
+            </div>
             <div class="journal-container">
-                <textarea class="champ-journal" placeholder="Qu'as-tu fait aujourd'hui ?"></textarea>
+                <textarea class="champ-journal" placeholder="Qu’avez-vous fait aujourd’hui ?" aria-label="Nouvelle entrée de journal"></textarea>
                 <button class="btn-ajout-journal">Ajouter au journal</button>
                 <div class="liste-journal"></div>
             </div>
         </div>
         <div class="affiche-tache" id="affiche-taches">
+            <div class="section-heading">
+                <div>
+                    <p class="section-eyebrow">VOTRE ESPACE</p>
+                    <h1 class="section-titre">Mes tâches</h1>
+                </div>
+                <p class="section-description">Une étape après l’autre.</p>
+            </div>
             <div class="a-faire">
                 <span>À faire</span>
                 <h2 id="nombre-a-faire">0</h2>
@@ -44,7 +55,7 @@
                 <h2 id="nombre-progression">0%</h2>
             </div>
             <div class="ajout-tache-container">
-                <input type="text" placeholder="Ajouter une nouvelle tache à faire" name="" class="champ-ajout">
+                <input type="text" placeholder="Ajouter une tâche à faire" class="champ-ajout" aria-label="Nouvelle tâche">
                 <div class="rappel-tache">
                     <label for="date-tache">Date du rappel</label>
                     <input type="date" class="date-tache" id="date-tache">
@@ -63,18 +74,25 @@
             </div>
         </div>
         <div class="affiche-planing" id="affiche-planing">
-            <div class="affiche-planing-case"><!--afficher les programmes--></div>
-            <button class="btn-creer-planing">Ajouter</button>
+            <div class="section-heading">
+                <div>
+                    <p class="section-eyebrow">VOTRE ESPACE</p>
+                    <h1 class="section-titre">Mon programme</h1>
+                </div>
+                <p class="section-description">Planifiez les prochaines étapes.</p>
+            </div>
+            <div class="affiche-planing-case"></div>
+            <button class="btn-creer-planing" type="button">Ajouter un programme</button>
             <div class="ajout-planing-container">
-                <input type="text" placeholder="Ecrivis ce que tu as prévu de faire" class="champ-texte-planing" id="">
+                <input type="text" placeholder="Qu’avez-vous prévu ?" class="champ-texte-planing" aria-label="Description du programme">
                 <div class="jour-heure">
                     <div>
-                        <label for="time-planing">choisir l'heure</label>
-                        <input type="time" placeholder="Mettez l'heure du jour prévu" class="time-planing" name="" id="">
+                        <label for="time-planing">Heure</label>
+                        <input type="time" class="time-planing" id="time-planing">
                     </div>
                     <div>
-                        <label for="date-planing">choisir la date</label>
-                        <input type="date" placeholder="La date" class="date-planing" name="" id="">
+                        <label for="date-planing">Date</label>
+                        <input type="date" class="date-planing" id="date-planing">
                     </div>
                 </div>
                 <div class="palette-de-coleur-container">
@@ -84,7 +102,13 @@
             </div>
         </div>
         <div class="affiche-reglage" id="affiche-reglage">
-            <h1 class="section-titre">Paramètres</h1>
+            <div class="section-heading">
+                <div>
+                    <p class="section-eyebrow">PRÉFÉRENCES</p>
+                    <h1 class="section-titre">Paramètres</h1>
+                </div>
+                <p class="section-description">Personnalisez votre expérience.</p>
+            </div>
             <div class="reglage-container">
                 <label for="nom-utilisateur-reglage">Nom d’utilisateur</label>
                 <input type="text" id="nom-utilisateur-reglage" maxlength="24" autocomplete="nickname">

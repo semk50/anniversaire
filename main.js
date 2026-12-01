@@ -15,15 +15,15 @@ class Navigation {
 
     afficher(bouton) {
         Object.values(this.sections).forEach((section) => {
-            section.style.display = "none";
+            section.classList.remove("visible");
         });
         this.boutons.forEach((item) => item.classList.remove("active"));
         bouton.classList.add("active");
 
-        if (bouton.classList.contains("btn-journal")) this.sections.journal.style.display = "block";
-        if (bouton.classList.contains("btn-taches")) this.sections.taches.style.display = "block";
-        if (bouton.classList.contains("btn-planing")) this.sections.planing.style.display = "block";
-        if (bouton.classList.contains("btn-reglage")) this.sections.reglage.style.display = "block";
+        if (bouton.classList.contains("btn-journal")) this.sections.journal.classList.add("visible");
+        if (bouton.classList.contains("btn-taches")) this.sections.taches.classList.add("visible");
+        if (bouton.classList.contains("btn-planing")) this.sections.planing.classList.add("visible");
+        if (bouton.classList.contains("btn-reglage")) this.sections.reglage.classList.add("visible");
     }
 }
 
